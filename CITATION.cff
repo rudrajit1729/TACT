@@ -28,7 +28,7 @@ keywords:
   - research methods
   - software engineering
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "TACT: A Pragmatic Approach to Qualitative Analysis with an AI Council"
   authors:
     - family-names: Choudhuri
@@ -39,5 +39,12 @@ preferred-citation:
       given-names: Carmen
     - family-names: Sarma
       given-names: Anita
-  year: 2026
-  notes: "Manuscript under review"
+  collection-title: "Proceedings of the 49th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)"
+  conference:
+    name: "ICSE-SEIP 2027"
+  year: 2027
+  url: "https://arxiv.org/abs/2611.05702"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.05702"
+      description: "arXiv preprint"

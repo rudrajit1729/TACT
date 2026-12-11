@@ -1,5 +1,8 @@
 # TACT: Traceable AI Council for Thematic analysis
 
+**Paper:** [TACT: A Pragmatic Approach to Qualitative Analysis with an AI Council](https://arxiv.org/abs/2611.05702)
+(ICSE-SEIP 2027; arXiv:2611.05702)
+
 A bounded AI council procedure that enables teams
 to analyze qualitative data at scale with guardrails while keeping interpretation and discernment with
 humans. In TACT, **AI models** discover and apply patterns in the data, **deterministic programs**
@@ -198,11 +201,14 @@ CITATION.cff                  how to cite
 Please cite the paper (see also `CITATION.cff`):
 
 ```bibtex
-@unpublished{choudhuri2026tact,
-  author = {Choudhuri, Rudrajit and Bird, Christian and Badea, Carmen and Sarma, Anita},
-  title  = {{TACT}: A Pragmatic Approach to Qualitative Analysis with an {AI} Council},
-  year   = {2026},
-  note   = {Manuscript under review}
+@inproceedings{choudhuri2027tact,
+  author    = {Choudhuri, Rudrajit and Bird, Christian and Badea, Carmen and Sarma, Anita},
+  title     = {{TACT}: A Pragmatic Approach to Qualitative Analysis with an {AI} Council},
+  booktitle = {Proceedings of the 49th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP)},
+  year      = {2027},
+  eprint    = {2611.05702},
+  archivePrefix = {arXiv},
+  url       = {https://arxiv.org/abs/2611.05702}
 }
 ```
 
